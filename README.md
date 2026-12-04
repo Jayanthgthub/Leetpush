@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jayanthgthub/Leetpush/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2409-count-days-spent-together](https://github.com/Jayanthgthub/Leetpush/tree/master/2409-count-days-spent-together) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Jayanthgthub/Leetpush/tree/master/2559-count-vowel-strings-in-ranges) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Jayanthgthub/Leetpush/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Jayanthgthub/Leetpush/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0202-happy-number](https://github.com/Jayanthgthub/Leetpush/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Jayanthgthub/Leetpush/tree/master/0344-reverse-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Jayanthgthub/Leetpush/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
